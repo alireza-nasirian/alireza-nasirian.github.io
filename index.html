@@ -8,6 +8,64 @@
       name="description"
       content="Alireza Nasirianfar — M.Sc. Computer Science at Université de Montréal. Research in software engineering and supply chain security."
     />
+    <link rel="canonical" href="https://alireza-nasirian.github.io/" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content="Alireza Nasirianfar" />
+    <meta
+      property="og:description"
+      content="M.Sc. student at Université de Montréal researching software supply chain security."
+    />
+    <meta property="og:url" content="https://alireza-nasirian.github.io/" />
+    <meta property="og:image" content="https://alireza-nasirian.github.io/profile.jpg" />
+    <meta property="profile:first_name" content="Alireza" />
+    <meta property="profile:last_name" content="Nasirianfar" />
+    <meta name="twitter:card" content="summary" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Alireza Nasirianfar",
+        "url": "https://alireza-nasirian.github.io/",
+        "image": "https://alireza-nasirian.github.io/profile.jpg",
+        "email": "mailto:alireza.nasirianfar@umontreal.ca",
+        "jobTitle": "M.Sc. Student and Research Assistant",
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "name": "Université de Montréal",
+          "url": "https://www.umontreal.ca/"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Amirkabir University of Technology",
+          "url": "https://aut.ac.ir/en"
+        },
+        "knowsAbout": [
+          "Software Supply Chain Security",
+          "CI/CD Security",
+          "Empirical Software Engineering",
+          "Static Analysis"
+        ],
+        "sameAs": [
+          "https://scholar.google.ca/citations?user=0rMOfMYAAAAJ",
+          "https://github.com/alireza-nasirian",
+          "https://www.linkedin.com/in/alireza-nasirian/"
+        ]
+      }
+    </script>
+
+    <script>
+      (function () {
+        const stored = localStorage.getItem('theme');
+        const prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
+        if (stored === 'light' || (stored === null && prefersLight)) {
+          document.documentElement.classList.add('light');
+        }
+      })();
+    </script>
+
     <link rel="stylesheet" href="styles.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -27,7 +85,7 @@
         <a href="#cv">CV</a>
         <a href="#contact">Contact</a>
       </nav>
-      <button type="button" class="theme-toggle" aria-label="Toggle dark/light mode">
+      <button type="button" class="theme-toggle" aria-label="Light mode" aria-pressed="false">
         <span class="theme-icon sun" aria-hidden="true">☀</span>
         <span class="theme-icon moon" aria-hidden="true">☾</span>
       </button>
@@ -35,7 +93,7 @@
 
     <main>
       <section class="hero" id="home">
-        <img src="profile.jpg" alt="Alireza Nasirianfar" class="profile-photo" width="200" height="200" />
+        <img src="profile.jpg" alt="Alireza Nasirianfar" class="profile-photo" width="180" height="180" />
         <p class="hero-greeting">Hi, I'm</p>
         <h1 class="hero-name">Alireza Nasirianfar</h1>
         <p class="hero-bio">
@@ -46,76 +104,82 @@
       <section class="section about-section" id="about">
         <h2 class="section-title">About</h2>
         <p class="section-text">
-          I am an M.Sc. student and Research Assistant at Université de Montréal, working under the supervision of Prof. Benoit Baudry. My research focuses on software supply chain security, particularly the security analysis of GitHub Actions workflows. I previously worked as a Security Research Intern at BoostSecurity, where I contributed to research on CI/CD security and the development of the WAVES benchmark. Before that, I worked as a Software Engineer at Tosan. I hold a B.Sc. in Computer Engineering from Amirkabir University of Technology (Tehran Polytechnic).
+          I am an M.Sc. student and Research Assistant at
+          <a href="https://www.umontreal.ca/" target="_blank" rel="noopener noreferrer">Université de Montréal</a>,
+          working under the supervision of
+          <a href="https://softwarediversity.eu/" target="_blank" rel="noopener noreferrer">Prof. Benoit Baudry</a>.
+          My research focuses on software supply chain security, particularly the security analysis of GitHub Actions
+          workflows. I previously worked as a Security Research Intern at
+          <a href="https://boostsecurity.io/" target="_blank" rel="noopener noreferrer">BoostSecurity</a>, where I
+          contributed to research on CI/CD security and the development of the WAVES benchmark. Before that, I worked as
+          a Software Engineer at Tosan. I hold a B.Sc. in Computer Engineering from
+          <a href="https://aut.ac.ir/en" target="_blank" rel="noopener noreferrer">Amirkabir University of Technology</a>
+          (Tehran Polytechnic).
         </p>
       </section>
 
-        <section class="section timeline-section" id="timeline">
-            <h2 class="section-title">Timeline</h2>
+      <section class="section timeline-section" id="timeline">
+        <h2 class="section-title">Timeline</h2>
 
-            <div class="timeline-compact">
-				<div class="tl-row">
-					<span class="tl-dot"></span>
-					<span class="tl-badge research">Research</span>
-					<div class="tl-content">
-					<strong>Research Assistant</strong>
-					<span class="tl-meta">UdeM · Prof. Benoit Baudry · Jan 2026–Present</span>
-				</div>
+        <div class="timeline-compact">
+          <div class="tl-row">
+            <span class="tl-dot"></span>
+            <span class="tl-badge work">Industry</span>
+            <div class="tl-content">
+              <strong>Security Research Intern</strong>
+              <span class="tl-meta">BoostSecurity · May 2026–Sep 2026</span>
             </div>
-            
-			  <div class="tl-row">
-                <span class="tl-dot"></span>
-                <span class="tl-badge work">Industry</span>
-                <div class="tl-content">
-                    <strong>Security Researcher Intern</strong>
-                    <span class="tl-meta">BoostSecurity · May 2026–Sep 2026</span>
-                </div>
           </div>
 
-                <div class="tl-row">
-                    <span class="tl-dot"></span>
-                    <span class="tl-badge edu">Education</span>
-                    <div class="tl-content">
-                        <strong>M.Sc. Computer Science</strong>
-                        <span class="tl-meta">Université de Montréal · 2026–Present</span>
-                    </div>
-                </div>
-
-                <div class="tl-row">
-                    <span class="tl-dot"></span>
-                    <span class="tl-badge research">Research</span>
-                    <div class="tl-content">
-                        <strong>Research Assistant</strong>
-                        <span class="tl-meta">AUT · Dr. Nickabadi · Dec 2023–Apr 2025</span>
-                    </div>
-                </div>
-
-                <div class="tl-row">
-                    <span class="tl-dot"></span>
-                    <span class="tl-badge work">Industry</span>
-                    <div class="tl-content">
-                        <strong>Software Engineer (Payment Team)</strong>
-                        <span class="tl-meta">Tosan · Feb 2022–Dec 2025</span>
-                    </div>
-                </div>
-
-                <div class="tl-row">
-                    <span class="tl-dot"></span>
-                    <span class="tl-badge edu">Education</span>
-                    <div class="tl-content">
-                        <strong>B.Sc. Computer Engineering</strong>
-                        <span class="tl-meta">Amirkabir University of Technology · 2020–2025</span>
-                    </div>
-                </div>
-
+          <div class="tl-row highlight">
+            <span class="tl-dot"></span>
+            <span class="tl-badge research">Research</span>
+            <div class="tl-content">
+              <strong>Research Assistant</strong>
+              <span class="tl-meta">UdeM · Prof. Benoit Baudry · Jan 2026–Present</span>
             </div>
-        </section>
+          </div>
 
+          <div class="tl-row highlight">
+            <span class="tl-dot"></span>
+            <span class="tl-badge edu">Education</span>
+            <div class="tl-content">
+              <strong>M.Sc. Computer Science</strong>
+              <span class="tl-meta">Université de Montréal · 2026–Present</span>
+            </div>
+          </div>
 
+          <div class="tl-row">
+            <span class="tl-dot"></span>
+            <span class="tl-badge research">Research</span>
+            <div class="tl-content">
+              <strong>Research Assistant</strong>
+              <span class="tl-meta">AUT · Dr. Nickabadi · Dec 2023–Apr 2025</span>
+            </div>
+          </div>
 
-        <section class="section interests-section" id="interests">
-        <h2 class="section-title">My Interests...</h2>
-        <h3 class="subsection">Research</h3>
+          <div class="tl-row">
+            <span class="tl-dot"></span>
+            <span class="tl-badge work">Industry</span>
+            <div class="tl-content">
+              <strong>Software Engineer (Payment Team)</strong>
+              <span class="tl-meta">Tosan · Feb 2022–Dec 2025</span>
+            </div>
+          </div>
+
+          <div class="tl-row">
+            <span class="tl-dot"></span>
+            <span class="tl-badge edu">Education</span>
+            <div class="tl-content">
+              <strong>B.Sc. Computer Engineering</strong>
+              <span class="tl-meta">Amirkabir University of Technology · 2020–2025</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section interests-section" id="interests">
+        <h2 class="section-title">Research Interests</h2>
         <div class="tag-list">
           <span class="tag">Software Supply Chain Security</span>
           <span class="tag">Empirical Software Engineering</span>
@@ -139,13 +203,12 @@
       <section class="section contact-section" id="contact">
         <h2 class="section-title">Contact Me</h2>
         <p class="section-text contact-intro">
-          Feel free to contact me via any of the platforms listed below.
+          Email is the best way to reach me. You can also find me on the platforms below.
         </p>
         <div class="contact-details">
           <p class="contact-line"><a href="mailto:alireza.nasirianfar@umontreal.ca">alireza.nasirianfar@umontreal.ca</a></p>
         </div>
         <div class="contact-icons">
-          <a href="mailto:alireza.nasirianfar@umontreal.ca" aria-label="Email" class="icon-link">✉</a>
           <a href="https://www.linkedin.com/in/alireza-nasirian/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="icon-link">in</a>
           <a href="https://github.com/alireza-nasirian" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="icon-link">
             <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
@@ -167,17 +230,12 @@
       (function () {
         const toggle = document.querySelector('.theme-toggle');
         const html = document.documentElement;
-        const stored = localStorage.getItem('theme');
-        // Dark mode is default; only apply light if the user previously chose it
-        if (stored === 'light') {
-          html.classList.add('light');
-        } else {
-          if (stored === null) localStorage.setItem('theme', 'dark');
-        }
+        toggle.setAttribute('aria-pressed', html.classList.contains('light'));
 
         toggle.addEventListener('click', function () {
-          html.classList.toggle('light');
-          localStorage.setItem('theme', html.classList.contains('light') ? 'light' : 'dark');
+          const isLight = html.classList.toggle('light');
+          localStorage.setItem('theme', isLight ? 'light' : 'dark');
+          toggle.setAttribute('aria-pressed', isLight);
         });
       })();
     </script>
