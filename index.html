@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Alireza Nasirianfar | Home</title>
+    <title>Alireza Nasirianfar · Software Supply Chain Security Researcher, Université de Montréal</title>
     <meta
       name="description"
-      content="Alireza Nasirianfar — M.Sc. Computer Science at Université de Montréal. Research in software engineering and supply chain security."
+      content="Alireza Nasirianfar — M.Sc. student at Université de Montréal researching software supply chain security and the security of GitHub Actions workflows."
     />
     <link rel="canonical" href="https://alireza-nasirian.github.io/" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
@@ -15,7 +15,7 @@
     <meta property="og:title" content="Alireza Nasirianfar" />
     <meta
       property="og:description"
-      content="M.Sc. student at Université de Montréal researching software supply chain security."
+      content="M.Sc. student at Université de Montréal researching software supply chain security and GitHub Actions workflows."
     />
     <meta property="og:url" content="https://alireza-nasirian.github.io/" />
     <meta property="og:image" content="https://alireza-nasirian.github.io/profile.jpg" />
@@ -45,8 +45,13 @@
         "knowsAbout": [
           "Software Supply Chain Security",
           "CI/CD Security",
+          "GitHub Actions",
           "Empirical Software Engineering",
-          "Static Analysis"
+          "Static Analysis",
+          "Software Engineering Automation",
+          "Python",
+          "Java",
+          "Spring Boot"
         ],
         "sameAs": [
           "https://scholar.google.ca/citations?user=0rMOfMYAAAAJ",
@@ -70,174 +75,553 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Instrument+Serif:ital@0;1&display=swap"
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Mona+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
+    <script src="script.js" defer></script>
   </head>
   <body>
-    <header class="site-header">
-      <a href="#" class="logo">alireza nasirianfar</a>
-      <nav class="nav-links">
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#timeline">Timeline</a>
-        <a href="#interests">Interests</a>
-        <a href="#cv">CV</a>
-        <a href="#contact">Contact</a>
-      </nav>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="topbar">
+      <a href="#summary" class="crumbs">
+        <img src="profile.jpg" alt="" class="crumb-avatar" width="24" height="24" />
+        <span class="crumb">alireza-nasirian</span>
+        <span class="crumb-sep">/</span>
+        <span class="crumb crumb-optional">homepage</span>
+        <span class="crumb-sep crumb-optional">/</span>
+        <span class="crumb crumb-optional">actions</span>
+        <span class="crumb-sep crumb-optional">/</span>
+        <strong class="crumb">career.yml</strong>
+      </a>
       <button type="button" class="theme-toggle" aria-label="Light mode" aria-pressed="false">
-        <span class="theme-icon sun" aria-hidden="true">☀</span>
-        <span class="theme-icon moon" aria-hidden="true">☾</span>
+        <svg class="theme-icon moon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M9.6 1.3a.75.75 0 0 1 .83-.2 7 7 0 1 1-9.32 9.32.75.75 0 0 1 1-.95 5.5 5.5 0 0 0 7.32-7.32.75.75 0 0 1 .17-.85Z"/></svg>
+        <svg class="theme-icon sun" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3" fill="currentColor"/><path stroke="currentColor" stroke-width="1.5" stroke-linecap="round" d="M8 1v1.5M8 13.5V15M1 8h1.5M13.5 8H15M3.05 3.05l1.06 1.06M11.89 11.89l1.06 1.06M3.05 12.95l1.06-1.06M11.89 4.11l1.06-1.06"/></svg>
       </button>
     </header>
 
-    <main>
-      <section class="hero" id="home">
-        <img src="profile.jpg" alt="Alireza Nasirianfar" class="profile-photo" width="180" height="180" />
-        <p class="hero-greeting">Hi, I'm</p>
-        <h1 class="hero-name">Alireza Nasirianfar</h1>
-        <p class="hero-bio">
-          I'm an M.Sc. student in Computer Science at Université de Montréal, working on software supply chain security.
-        </p>
-      </section>
-
-      <section class="section about-section" id="about">
-        <h2 class="section-title">About</h2>
-        <p class="section-text">
-          I am an M.Sc. student and Research Assistant at
-          <a href="https://www.umontreal.ca/" target="_blank" rel="noopener noreferrer">Université de Montréal</a>,
-          working under the supervision of
-          <a href="https://softwarediversity.eu/" target="_blank" rel="noopener noreferrer">Prof. Benoit Baudry</a>.
-          My research focuses on software supply chain security, particularly the security analysis of GitHub Actions
-          workflows. I previously worked as a Security Research Intern at
-          <a href="https://boostsecurity.io/" target="_blank" rel="noopener noreferrer">BoostSecurity</a>, where I
-          contributed to research on CI/CD security and the development of the WAVES benchmark. Before that, I worked as
-          a Software Engineer at Tosan. I hold a B.Sc. in Computer Engineering from
-          <a href="https://aut.ac.ir/en" target="_blank" rel="noopener noreferrer">Amirkabir University of Technology</a>
-          (Tehran Polytechnic).
-        </p>
-      </section>
-
-      <section class="section timeline-section" id="timeline">
-        <h2 class="section-title">Timeline</h2>
-
-        <div class="timeline-compact">
-          <div class="tl-row">
-            <span class="tl-dot"></span>
-            <span class="tl-badge work">Industry</span>
-            <div class="tl-content">
-              <strong>Security Research Intern</strong>
-              <span class="tl-meta">BoostSecurity · May 2026–Sep 2026</span>
-            </div>
-          </div>
-
-          <div class="tl-row highlight">
-            <span class="tl-dot"></span>
-            <span class="tl-badge research">Research</span>
-            <div class="tl-content">
-              <strong>Research Assistant</strong>
-              <span class="tl-meta">UdeM · Prof. Benoit Baudry · Jan 2026–Present</span>
-            </div>
-          </div>
-
-          <div class="tl-row highlight">
-            <span class="tl-dot"></span>
-            <span class="tl-badge edu">Education</span>
-            <div class="tl-content">
-              <strong>M.Sc. Computer Science</strong>
-              <span class="tl-meta">Université de Montréal · 2026–Present</span>
-            </div>
-          </div>
-
-          <div class="tl-row">
-            <span class="tl-dot"></span>
-            <span class="tl-badge research">Research</span>
-            <div class="tl-content">
-              <strong>Research Assistant</strong>
-              <span class="tl-meta">AUT · Dr. Nickabadi · Dec 2023–Apr 2025</span>
-            </div>
-          </div>
-
-          <div class="tl-row">
-            <span class="tl-dot"></span>
-            <span class="tl-badge work">Industry</span>
-            <div class="tl-content">
-              <strong>Software Engineer (Payment Team)</strong>
-              <span class="tl-meta">Tosan · Feb 2022–Dec 2025</span>
-            </div>
-          </div>
-
-          <div class="tl-row">
-            <span class="tl-dot"></span>
-            <span class="tl-badge edu">Education</span>
-            <div class="tl-content">
-              <strong>B.Sc. Computer Engineering</strong>
-              <span class="tl-meta">Amirkabir University of Technology · 2020–2025</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section interests-section" id="interests">
-        <h2 class="section-title">Research Interests</h2>
-        <div class="tag-list">
-          <span class="tag">Software Supply Chain Security</span>
-          <span class="tag">Empirical Software Engineering</span>
-          <span class="tag">CI/CD Security</span>
-          <span class="tag">Static Analysis</span>
-          <span class="tag">Software Engineering Automation</span>
-        </div>
-      </section>
-
-      <section class="section cv-section" id="cv">
-        <h2 class="section-title">CV</h2>
-        <p class="section-text">
-          You can view or download my full curriculum vitae below.
-        </p>
-        <div class="cv-actions">
-          <a href="cv.pdf" target="_blank" rel="noopener noreferrer" class="cv-link cv-link-view">View CV</a>
-          <a href="cv.pdf" download class="cv-link cv-link-download">Download CV</a>
-        </div>
-      </section>
-
-      <section class="section contact-section" id="contact">
-        <h2 class="section-title">Contact Me</h2>
-        <p class="section-text contact-intro">
-          Email is the best way to reach me. You can also find me on the platforms below.
-        </p>
-        <div class="contact-details">
-          <p class="contact-line"><a href="mailto:alireza.nasirianfar@umontreal.ca">alireza.nasirianfar@umontreal.ca</a></p>
-        </div>
-        <div class="contact-icons">
-          <a href="https://www.linkedin.com/in/alireza-nasirian/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="icon-link">in</a>
-          <a href="https://github.com/alireza-nasirian" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="icon-link">
-            <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+    <div class="layout">
+      <aside class="sidebar">
+        <nav class="jobs-nav" aria-label="Jobs">
+          <a href="#summary" class="side-link">
+            <svg class="side-icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M6.9.5a1.75 1.75 0 0 1 2.2 0l5.25 4.2c.42.33.65.83.65 1.36v7.19A1.75 1.75 0 0 1 13.25 15h-3a.75.75 0 0 1-.75-.75V11h-3v3.25a.75.75 0 0 1-.75.75h-3A1.75 1.75 0 0 1 1 13.25V6.06c0-.53.24-1.03.65-1.36Zm1.26 1.17a.25.25 0 0 0-.32 0L2.6 5.87a.25.25 0 0 0-.1.19v7.19c0 .14.11.25.25.25H5V10.25a.75.75 0 0 1 .75-.75h4.5a.75.75 0 0 1 .75.75v3h2.25a.25.25 0 0 0 .25-.25V6.06a.25.25 0 0 0-.1-.2Z"/></svg>
+            Summary
           </a>
-          <a href="https://scholar.google.ca/citations?user=0rMOfMYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" class="icon-link">
-            <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg>
+          <p class="side-heading">Jobs</p>
+          <a href="#about" class="side-link"><span class="status success" role="img" aria-label="Succeeded"></span>about</a>
+          <a href="#experience" class="side-link"><span class="status running" role="img" aria-label="In progress"></span>experience</a>
+          <a href="#projects" class="side-link"><span class="status success" role="img" aria-label="Succeeded"></span>projects</a>
+          <a href="#teaching" class="side-link"><span class="status success" role="img" aria-label="Succeeded"></span>teaching</a>
+          <a href="#research-interests" class="side-link"><span class="status success" role="img" aria-label="Succeeded"></span>research-interests</a>
+          <a href="#artifacts" class="side-link"><span class="status success" role="img" aria-label="Succeeded"></span>artifacts</a>
+          <a href="#contact" class="side-link"><span class="status queued" role="img" aria-label="Queued"></span>contact</a>
+        </nav>
+        <div class="side-details">
+          <p class="side-heading">Run details</p>
+          <a href="https://github.com/alireza-nasirian/alireza-nasirian.github.io" target="_blank" rel="noopener noreferrer" class="side-link">
+            <svg class="side-icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M2 2.75C2 1.78 2.78 1 3.75 1h6.5c.46 0 .9.18 1.24.51l2 2c.33.34.51.78.51 1.24v8.5A1.75 1.75 0 0 1 12.25 15h-8.5A1.75 1.75 0 0 1 2 13.25Zm1.75-.25a.25.25 0 0 0-.25.25v10.5c0 .14.11.25.25.25h8.5a.25.25 0 0 0 .25-.25V5h-2.25A1.25 1.25 0 0 1 9 3.75V2.5Zm6.75.56v.69c0 .14.11.25.25.25h.69Z"/></svg>
+            Workflow file
           </a>
         </div>
-      </section>
-    </main>
+      </aside>
 
-    <footer>
-      <p>© <span id="year"></span> Alireza Nasirianfar</p>
+      <main id="main" class="content">
+        <section id="summary" class="summary" aria-labelledby="run-title">
+          <div class="run-head">
+            <img src="profile.jpg" alt="Alireza Nasirianfar" class="run-avatar" width="72" height="72" />
+            <div>
+              <p class="run-kicker">career.yml · run #2026</p>
+              <h1 id="run-title" class="run-title">
+                <span class="status running status-lg" role="img" aria-label="In progress"></span>
+                Alireza Nasirianfar
+              </h1>
+              <p class="tagline">
+                M.Sc. student at Université de Montréal, researching software supply chain security and the
+                security of GitHub Actions workflows.
+              </p>
+            </div>
+          </div>
+
+          <dl class="card summary-cells">
+            <div class="cell">
+              <dt>Triggered via curiosity</dt>
+              <dd>
+                <img src="profile.jpg" alt="" class="cell-avatar" width="20" height="20" />
+                alireza-nasirian started <code class="branch">msc/udem</code>
+              </dd>
+            </div>
+            <div class="cell">
+              <dt>Status</dt>
+              <dd class="status-text">In progress</dd>
+            </div>
+            <div class="cell">
+              <dt>Total duration</dt>
+              <dd class="mono"><span data-start="2020-09" data-plain>6y 4mo</span></dd>
+            </div>
+            <div class="cell">
+              <dt>Artifacts</dt>
+              <dd class="mono"><a href="#artifacts">1</a></dd>
+            </div>
+          </dl>
+
+          <div class="card graph-card">
+            <div class="graph-head">
+              <span class="mono graph-file">career.yml</span>
+              <span class="graph-trigger">on: push</span>
+            </div>
+            <div class="graph-scroll">
+              <div class="graph">
+                <div class="stage">
+                  <a href="#exp-bsc" class="node">
+                    <span class="status success" role="img" aria-label="Succeeded"></span>
+                    <span class="node-name">bsc-amirkabir</span>
+                    <span class="node-time">2020–25</span>
+                  </a>
+                </div>
+                <div class="stage">
+                  <a href="#exp-tosan" class="node">
+                    <span class="status success" role="img" aria-label="Succeeded"></span>
+                    <span class="node-name">tosan</span>
+                    <span class="node-time" data-start="2022-02" data-end="2025-12">3y 11mo</span>
+                  </a>
+                  <a href="#exp-aut-ra" class="node">
+                    <span class="status success" role="img" aria-label="Succeeded"></span>
+                    <span class="node-name">aut-research</span>
+                    <span class="node-time" data-start="2023-12" data-end="2025-04">1y 5mo</span>
+                  </a>
+                </div>
+                <div class="stage">
+                  <a href="#exp-msc" class="node node-running">
+                    <span class="status running" role="img" aria-label="In progress"></span>
+                    <span class="node-name">msc-udem</span>
+                    <span class="node-time" data-start="2026-01" data-plain>1y</span>
+                  </a>
+                </div>
+                <div class="stage">
+                  <a href="#exp-udem-ra" class="node node-running">
+                    <span class="status running" role="img" aria-label="In progress"></span>
+                    <span class="node-name">udem-research</span>
+                    <span class="node-time" data-start="2026-01" data-plain>1y</span>
+                  </a>
+                  <a href="#exp-boost" class="node">
+                    <span class="status success" role="img" aria-label="Succeeded"></span>
+                    <span class="node-name">boostsecurity</span>
+                    <span class="node-time" data-start="2026-05" data-end="2026-09">5mo</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="about" class="job" aria-labelledby="about-title">
+          <header class="job-head">
+            <div>
+              <h2 id="about-title" class="job-name">about</h2>
+              <p class="job-sub">succeeded · 2 steps</p>
+            </div>
+          </header>
+          <div class="steps">
+            <details class="step" open>
+              <summary>
+                <span class="chev" aria-hidden="true"></span>
+                <span class="status success" role="img" aria-label="Succeeded"></span>
+                <span class="step-name">Set up job</span>
+                <span class="step-time">0s</span>
+              </summary>
+              <ol class="log">
+                <li><span class="kw">Current runner version:</span> 'msc-2026'</li>
+                <li><span class="key">Runner location:</span> Montreal, Canada</li>
+                <li><span class="key">Supervisor:</span> <a href="https://softwarediversity.eu/" target="_blank" rel="noopener noreferrer">Prof. Benoit Baudry</a></li>
+                <li><span class="key">Languages:</span> Python, Java, Kotlin, C, SQL</li>
+                <li><span class="key">Security &amp; CI/CD:</span> GitHub Actions, Poutine, Zizmor, static analysis, Git, Docker</li>
+                <li><span class="key">Backend:</span> Spring Boot, Spring WebFlux/Reactor, Spring Security, REST, SOAP, OAuth 2.0, Keycloak</li>
+                <li><span class="key">Data &amp; research:</span> BigQuery, Pandas, scikit-learn, benchmark design, empirical evaluation</li>
+                <li><span class="key">Databases &amp; ML:</span> Oracle Database, Redis, Elasticsearch, PyTorch, TensorFlow, Hugging Face</li>
+                <li><span class="key">Spoken:</span> Persian (native), English</li>
+              </ol>
+            </details>
+            <details class="step" open>
+              <summary>
+                <span class="chev" aria-hidden="true"></span>
+                <span class="status success" role="img" aria-label="Succeeded"></span>
+                <span class="step-name">Run cat about.md</span>
+                <span class="step-time">1s</span>
+              </summary>
+              <ol class="log log-prose">
+                <li>
+                  I am an M.Sc. student and Research Assistant at
+                  <a href="https://www.umontreal.ca/" target="_blank" rel="noopener noreferrer">Université de Montréal</a>,
+                  working under the supervision of
+                  <a href="https://softwarediversity.eu/" target="_blank" rel="noopener noreferrer">Prof. Benoit Baudry</a>.
+                </li>
+                <li>
+                  My research focuses on software supply chain security, particularly the security analysis of GitHub
+                  Actions workflows.
+                </li>
+                <li>
+                  I previously worked as a Security Research Intern at
+                  <a href="https://boostsecurity.io/" target="_blank" rel="noopener noreferrer">BoostSecurity</a>, where I
+                  contributed to research on CI/CD security and the development of the WAVES benchmark.
+                </li>
+                <li>Before that, I worked as a Software Engineer at Tosan.</li>
+                <li>
+                  I hold a B.Sc. in Computer Engineering from
+                  <a href="https://aut.ac.ir/en" target="_blank" rel="noopener noreferrer">Amirkabir University of Technology</a>
+                  (Tehran Polytechnic).
+                </li>
+              </ol>
+            </details>
+          </div>
+        </section>
+
+        <section id="experience" class="job" aria-labelledby="experience-title">
+          <header class="job-head">
+            <div>
+              <h2 id="experience-title" class="job-name">experience</h2>
+              <p class="job-sub">in progress · 4 of 6 steps succeeded</p>
+            </div>
+            <button type="button" class="btn" data-toggle-all hidden>Expand all</button>
+          </header>
+          <div class="steps">
+            <details class="step" id="exp-udem-ra" open>
+              <summary>
+                <span class="chev" aria-hidden="true"></span>
+                <span class="status running" role="img" aria-label="In progress"></span>
+                <span class="step-name">Research Assistant <span class="step-org">· Université de Montréal</span></span>
+                <span class="step-time" data-start="2026-01">running · 1y</span>
+              </summary>
+              <ol class="log">
+                <li><span class="kw">Run</span> research --lab udem --supervisor "<a href="https://softwarediversity.eu/" target="_blank" rel="noopener noreferrer">Prof. Benoit Baudry</a>" --since 2026-01</li>
+                <li>Conduct empirical research on software supply chain security, with an emphasis on vulnerabilities in GitHub Actions and CI/CD workflows.</li>
+                <li>Developed WAVES, a manually verified benchmark of 475 workflows containing 2,424 evidence-linked security weakness instances across 10 categories.</li>
+                <li>Designed a diversity-aware sampling approach over a corpus of approximately 1.05 million workflow records, considering structural complexity, trigger risk, third-party action dependencies, and security exposure.</li>
+                <li>Evaluated GitHub Actions security scanners, including Poutine and Zizmor, to characterize detection coverage and identify gaps between tool findings and manually validated weaknesses.</li>
+                <li class="line-muted">Waiting for the next result…</li>
+              </ol>
+            </details>
+
+            <details class="step" id="exp-msc" open>
+              <summary>
+                <span class="chev" aria-hidden="true"></span>
+                <span class="status running" role="img" aria-label="In progress"></span>
+                <span class="step-name">M.Sc. Computer Science <span class="step-org">· Université de Montréal</span></span>
+                <span class="step-time" data-start="2026-01">running · 1y</span>
+              </summary>
+              <ol class="log">
+                <li><span class="kw">Run</span> enroll --program "M.Sc. Computer Science" --specialization "Software Engineering"</li>
+                <li><a href="https://www.umontreal.ca/" target="_blank" rel="noopener noreferrer">Université de Montréal</a>, Montreal, Canada</li>
+                <li class="line-ok">GPA: 4.3 / 4.3</li>
+                <li>Selected coursework: Art algorithmique et logiciel libre, Deep Learning for NLP</li>
+              </ol>
+            </details>
+
+            <details class="step" id="exp-boost">
+              <summary>
+                <span class="chev" aria-hidden="true"></span>
+                <span class="status success" role="img" aria-label="Succeeded"></span>
+                <span class="step-name">Security Research Intern <span class="step-org">· BoostSecurity</span></span>
+                <span class="step-time" data-start="2026-05" data-end="2026-09">5mo</span>
+              </summary>
+              <ol class="log">
+                <li><span class="kw">Run</span> intern --org "<a href="https://boostsecurity.io/" target="_blank" rel="noopener noreferrer">BoostSecurity</a>" --city Montreal --from 2026-05 --to 2026-09</li>
+                <li>Investigated security weaknesses in real-world GitHub Actions workflows and CI/CD pipelines using static-analysis techniques.</li>
+                <li>Contributed to the construction and manual validation of the WAVES benchmark for evaluating workflow security scanners.</li>
+                <li>Refined vulnerability-labeling procedures and analyzed scanner findings to support reproducible security evaluations.</li>
+                <li>Collaborated with academic and industry researchers on benchmark methodology and workflow security assessment.</li>
+              </ol>
+            </details>
+
+            <details class="step" id="exp-aut-ra">
+              <summary>
+                <span class="chev" aria-hidden="true"></span>
+                <span class="status success" role="img" aria-label="Succeeded"></span>
+                <span class="step-name">Research Assistant <span class="step-org">· Amirkabir University of Technology</span></span>
+                <span class="step-time" data-start="2023-12" data-end="2025-04">1y 5mo</span>
+              </summary>
+              <ol class="log">
+                <li><span class="kw">Run</span> research --lab aut --supervisor "Dr. Nickabadi" --from 2023-12 --to 2025-04</li>
+                <li>Developed a Persian social-media stance detection system using semi-supervised learning and transformer-based language models.</li>
+              </ol>
+            </details>
+
+            <details class="step" id="exp-tosan">
+              <summary>
+                <span class="chev" aria-hidden="true"></span>
+                <span class="status success" role="img" aria-label="Succeeded"></span>
+                <span class="step-name">Software Engineer, Payment Team <span class="step-org">· Tosan</span></span>
+                <span class="step-time" data-start="2022-02" data-end="2025-12">3y 11mo</span>
+              </summary>
+              <ol class="log">
+                <li><span class="kw">Run</span> engineer --org Tosan --team payment --city Tehran --from 2022-02 --to 2025-12</li>
+                <li>Developed microservice-based backend systems integrating REST and SOAP services.</li>
+                <li>Built reactive APIs using Spring Reactor and Spring WebClient.</li>
+                <li>Implemented authentication and authorization using OAuth 2.0, Spring Security, and Keycloak.</li>
+                <li>Worked on high-volume banking and ISO 8583 transaction systems using Oracle Database and jPOS.</li>
+              </ol>
+            </details>
+
+            <details class="step" id="exp-bsc">
+              <summary>
+                <span class="chev" aria-hidden="true"></span>
+                <span class="status success" role="img" aria-label="Succeeded"></span>
+                <span class="step-name">B.Sc. Computer Engineering <span class="step-org">· Amirkabir University of Technology</span></span>
+                <span class="step-time">2020–2025</span>
+              </summary>
+              <ol class="log">
+                <li><span class="kw">Run</span> study --degree "B.Sc. Computer Engineering" --city Tehran</li>
+                <li><a href="https://aut.ac.ir/en" target="_blank" rel="noopener noreferrer">Amirkabir University of Technology</a> (Tehran Polytechnic), Tehran, Iran</li>
+                <li class="line-ok">GPA: 17.72 / 20</li>
+                <li>Selected coursework: Artificial Intelligence, Information Retrieval, Algorithms, Data Structures, Linear Algebra</li>
+              </ol>
+            </details>
+          </div>
+        </section>
+
+        <section id="projects" class="job" aria-labelledby="projects-title">
+          <header class="job-head">
+            <div>
+              <h2 id="projects-title" class="job-name">projects</h2>
+              <p class="job-sub">succeeded · 5 steps</p>
+            </div>
+            <button type="button" class="btn" data-toggle-all hidden>Expand all</button>
+          </header>
+          <div class="steps">
+            <details class="step" id="proj-waves" open>
+              <summary>
+                <span class="chev" aria-hidden="true"></span>
+                <span class="status success" role="img" aria-label="Succeeded"></span>
+                <span class="step-name">WAVES <span class="step-org">· GitHub Actions security benchmark</span></span>
+                <span class="step-time">benchmark</span>
+              </summary>
+              <div class="step-body">
+                <div class="annotations">
+                  <p class="annotations-head">Annotations <span>4 notices</span></p>
+                  <ul>
+                    <li><span class="status notice" aria-hidden="true"></span><span><strong>475</strong> real-world workflows</span></li>
+                    <li><span class="status notice" aria-hidden="true"></span><span><strong>2,424</strong> manually verified weakness instances</span></li>
+                    <li><span class="status notice" aria-hidden="true"></span><span><strong>10</strong> weakness categories</span></li>
+                    <li><span class="status notice" aria-hidden="true"></span><span>Zizmor: <strong>0.70</strong> precision · <strong>0.42</strong> recall</span></li>
+                  </ul>
+                </div>
+              </div>
+              <ol class="log">
+                <li><span class="kw">Run</span> evaluate --scanners poutine,zizmor --benchmark waves</li>
+                <li>Developed a benchmark of 475 real-world workflows with 2,424 manually verified security weakness instances across 10 categories.</li>
+                <li>Used it to evaluate Poutine and Zizmor, analyze rule coverage and missed detections, and measure scanner performance.</li>
+              </ol>
+            </details>
+
+            <details class="step" id="proj-stance">
+              <summary>
+                <span class="chev" aria-hidden="true"></span>
+                <span class="status success" role="img" aria-label="Succeeded"></span>
+                <span class="step-name">Persian Social-Media Stance Detection <span class="step-org">· B.Sc. capstone</span></span>
+                <span class="step-time">nlp</span>
+              </summary>
+              <ol class="log">
+                <li><span class="kw">Run</span> python train.py --models parsbert,sentencebert --labels semi-supervised</li>
+                <li>Developed a stance detection pipeline for Persian tweets using text preprocessing and semi-supervised label propagation (KNN and RBF).</li>
+                <li>Used transformer-based models including ParsBERT and SentenceBERT.</li>
+              </ol>
+            </details>
+
+            <details class="step" id="proj-rating">
+              <summary>
+                <span class="chev" aria-hidden="true"></span>
+                <span class="status success" role="img" aria-label="Succeeded"></span>
+                <span class="step-name">Rating App</span>
+                <span class="step-time">java</span>
+              </summary>
+              <ol class="log">
+                <li><span class="kw">Run</span> ./mvnw spring-boot:run</li>
+                <li>Built a customer-feedback REST API with Spring Boot, Hibernate, Spring Security, JUnit, and Mockito.</li>
+              </ol>
+            </details>
+
+            <details class="step" id="proj-cifar">
+              <summary>
+                <span class="chev" aria-hidden="true"></span>
+                <span class="status success" role="img" aria-label="Succeeded"></span>
+                <span class="step-name">Image Classification <span class="step-org">· CIFAR-10</span></span>
+                <span class="step-time">pytorch</span>
+              </summary>
+              <ol class="log">
+                <li><span class="kw">Run</span> python train.py --dataset cifar10 --models mlp,cnn</li>
+                <li>Implemented MLP and CNN models in PyTorch for CIFAR-10 image classification.</li>
+                <li class="line-ok">Test accuracy: MLP 50% · CNN 70%</li>
+              </ol>
+            </details>
+
+            <details class="step" id="proj-search">
+              <summary>
+                <span class="chev" aria-hidden="true"></span>
+                <span class="status success" role="img" aria-label="Succeeded"></span>
+                <span class="step-name">Search Engine</span>
+                <span class="step-time">ir</span>
+              </summary>
+              <ol class="log">
+                <li><span class="kw">Run</span> python index.py --normalize --stem --positional</li>
+                <li>Built an information retrieval engine with normalization, stemming, and a positional inverted index.</li>
+              </ol>
+            </details>
+          </div>
+        </section>
+
+        <section id="teaching" class="job" aria-labelledby="teaching-title">
+          <header class="job-head">
+            <div>
+              <h2 id="teaching-title" class="job-name">teaching</h2>
+              <p class="job-sub">succeeded · matrix: 6 jobs</p>
+            </div>
+          </header>
+          <ul class="matrix">
+            <li>
+              <span class="status success" role="img" aria-label="Succeeded"></span>
+              <span class="matrix-term">W26</span>
+              <span class="matrix-course">Algorithmic Art and Free Software</span>
+              <span class="matrix-meta">Prof. Benoit Baudry · UdeM</span>
+            </li>
+            <li>
+              <span class="status success" role="img" aria-label="Succeeded"></span>
+              <span class="matrix-term">S24</span>
+              <span class="matrix-course">Information Retrieval</span>
+              <span class="matrix-meta">Dr. Nickabadi · AUT</span>
+            </li>
+            <li>
+              <span class="status success" role="img" aria-label="Succeeded"></span>
+              <span class="matrix-term">S24</span>
+              <span class="matrix-course">Computer Networks</span>
+              <span class="matrix-meta">Dr. Sabaei · AUT</span>
+            </li>
+            <li>
+              <span class="status success" role="img" aria-label="Succeeded"></span>
+              <span class="matrix-term">S24</span>
+              <span class="matrix-course">Software Engineering II</span>
+              <span class="matrix-meta">Dr. Gohari · AUT</span>
+            </li>
+            <li>
+              <span class="status success" role="img" aria-label="Succeeded"></span>
+              <span class="matrix-term">S24</span>
+              <span class="matrix-course">Assembly Language</span>
+              <span class="matrix-meta">Dr. Farbeh · AUT</span>
+            </li>
+            <li>
+              <span class="status success" role="img" aria-label="Succeeded"></span>
+              <span class="matrix-term">F23</span>
+              <span class="matrix-course">Advanced Programming</span>
+              <span class="matrix-meta">Dr. Ziaeetabar · AUT</span>
+            </li>
+          </ul>
+        </section>
+
+        <section id="research-interests" class="job" aria-labelledby="interests-title">
+          <header class="job-head">
+            <div>
+              <h2 id="interests-title" class="job-name">research-interests</h2>
+              <p class="job-sub">succeeded · 0 vulnerabilities found</p>
+            </div>
+          </header>
+          <div class="tree-wrap">
+            <p class="tree-cmd"><span class="prompt">$</span> npm ls --all</p>
+            <ul class="tree">
+              <li class="tree-root">alireza@2026.0.0 <span class="tree-path">~/research</span></li>
+              <li><span class="tree-glyph">├──</span><span class="pkg">software-supply-chain-security</span></li>
+              <li><span class="tree-glyph">├──</span><span class="pkg">ci-cd-security</span></li>
+              <li><span class="tree-glyph">│   └──</span><span class="pkg">github-actions</span></li>
+              <li><span class="tree-glyph">├──</span><span class="pkg">static-analysis</span></li>
+              <li><span class="tree-glyph">├──</span><span class="pkg">empirical-software-engineering</span></li>
+              <li><span class="tree-glyph">└──</span><span class="pkg">software-engineering-automation</span></li>
+            </ul>
+          </div>
+        </section>
+
+        <section id="artifacts" class="job" aria-labelledby="artifacts-title">
+          <header class="job-head">
+            <div>
+              <h2 id="artifacts-title" class="job-name">artifacts</h2>
+              <p class="job-sub">Produced during runtime</p>
+            </div>
+          </header>
+          <table class="artifacts">
+            <thead>
+              <tr>
+                <th scope="col">Name</th>
+                <th scope="col">Size</th>
+                <th scope="col"><span class="sr-only">Actions</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <span class="artifact-name">
+                    <svg class="artifact-icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" d="M8 1.5l6 3v7l-6 3-6-3v-7Z M2 4.5l6 3 6-3 M8 7.5v7"/></svg>
+                    cv.pdf
+                  </span>
+                </td>
+                <td class="mono">181 KB</td>
+                <td class="artifact-actions">
+                  <a href="cv.pdf" target="_blank" rel="noopener noreferrer" class="btn">View</a>
+                  <a href="cv.pdf" download class="btn btn-primary">Download</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section id="contact" class="job" aria-labelledby="contact-title">
+          <header class="job-head">
+            <div>
+              <h2 id="contact-title" class="job-name">contact</h2>
+              <p class="job-sub">queued · waiting for your message</p>
+            </div>
+          </header>
+          <dl class="outputs">
+            <div class="output">
+              <dt>email</dt>
+              <dd>
+                <a href="mailto:alireza.nasirianfar@umontreal.ca">
+                  <svg class="output-icon" viewBox="0 0 16 16" aria-hidden="true"><rect x="1.25" y="3" width="13.5" height="10" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M1.75 4.25 8 8.75l6.25-4.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+                  alireza.nasirianfar@umontreal.ca
+                </a>
+              </dd>
+            </div>
+            <div class="output">
+              <dt>scholar</dt>
+              <dd>
+                <a href="https://scholar.google.ca/citations?user=0rMOfMYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">
+                  <svg class="output-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg>
+                  Google Scholar
+                </a>
+              </dd>
+            </div>
+            <div class="output">
+              <dt>github</dt>
+              <dd>
+                <a href="https://github.com/alireza-nasirian" target="_blank" rel="noopener noreferrer">
+                  <svg class="output-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                  alireza-nasirian
+                </a>
+              </dd>
+            </div>
+            <div class="output">
+              <dt>linkedin</dt>
+              <dd>
+                <a href="https://www.linkedin.com/in/alireza-nasirian/" target="_blank" rel="noopener noreferrer">
+                  <svg class="output-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                  alireza-nasirian
+                </a>
+              </dd>
+            </div>
+          </dl>
+        </section>
+      </main>
+    </div>
+
+    <footer class="footer">
+      <p>
+        © <span id="year">2026</span> Alireza Nasirianfar<span class="render-note" hidden> · page rendered in <span id="render-time"></span></span>
+      </p>
     </footer>
-
-    <script>
-      document.getElementById('year').textContent = new Date().getFullYear();
-
-      (function () {
-        const toggle = document.querySelector('.theme-toggle');
-        const html = document.documentElement;
-        toggle.setAttribute('aria-pressed', html.classList.contains('light'));
-
-        toggle.addEventListener('click', function () {
-          const isLight = html.classList.toggle('light');
-          localStorage.setItem('theme', isLight ? 'light' : 'dark');
-          toggle.setAttribute('aria-pressed', isLight);
-        });
-      })();
-    </script>
   </body>
 </html>
